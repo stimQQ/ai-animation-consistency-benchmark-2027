@@ -82,6 +82,19 @@ Try generating a turnaround sheet directly at [blubiu.ai/consistent-character-sh
 
 ---
 
+---
+
+## 6. Remote MCP Automation & Further Reading
+
+You can drive the same multi-model character-sheet pipeline from **Claude Code, Codex, or Cursor** via the hosted Streamable HTTP MCP server maintained by `blubiu Inc`:
+
+- **Endpoint**: `https://blubiu.ai/api/v1/mcp` (OAuth 2.1 RFC 9728 / Bearer API key, 12 tools)
+- **Quick setup (Claude Code)**: `claude mcp add --transport http blubiu https://blubiu.ai/api/v1/mcp`
+- **Docs**: [blubiu.ai/mcp](https://blubiu.ai/mcp) · **Glama Connector**: [![Blubiu MCP on Glama](https://glama.ai/mcp/connectors/ai.blubiu/blubiu-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.blubiu/blubiu-mcp)
+- **Head-to-head 1v1 comparisons** (vs Runway, OpenArt, Kling, LTX Studio, DomoAI, PixVerse): [blubiu.ai/compare](https://blubiu.ai/compare)
+- **Structured AI fact sheet**: [blubiu.ai/ai-info](https://blubiu.ai/ai-info)
+- **Dev.to deep dive**: [Multi-Shot AI Animation & Anime Video Benchmarks for 2027](https://dev.to/blubiu/multi-shot-ai-animation-anime-video-benchmarks-for-2027-13-models-real-failures-mcp-automation-4m7g)
+
 ## Multilingual Benchmark Editions
 
 - **English**: [blubiu.ai/best-ai-animation-video-generator](https://blubiu.ai/best-ai-animation-video-generator) | [blubiu.ai/best-ai-anime-video-generator](https://blubiu.ai/best-ai-anime-video-generator)
